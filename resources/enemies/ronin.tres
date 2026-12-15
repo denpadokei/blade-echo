@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+id = "ronin"
+display_name = "浪人"
+sprite = "ronin"
+boss = false
+chapter = 0
+title = ""
+description = "主を失った剣士。隙の少ない太刀筋で斬り込む。"
+hp = 64.0
+damage = 12.0
+speed = 96.0
+poise = 24.0
+souls = 26
+base_params = {
+"body_w": 24.00,
+"body_h": 50.00,
+"max_posture_mult": 1.25
+}

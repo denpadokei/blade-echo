@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+id = "boss_rasetsu"
+display_name = "鬼哭の魔王・羅刹"
+sprite = "boss_rasetsu"
+boss = true
+chapter = 4
+title = "鬼哭の魔王"
+description = "百鬼を統べる魔王。三つの相を持ち、全てを絶つ。"
+hp = 1680.0
+damage = 30.0
+speed = 112.0
+poise = 200.0
+souls = 650
+base_params = {
+"body_w": 64.00,
+"body_h": 104.00,
+"max_posture_mult": 1.25,
+"hit_posture_mult": 0.75,
+"break_duration": 1.20
+}

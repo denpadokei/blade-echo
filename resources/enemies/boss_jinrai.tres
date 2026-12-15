@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+id = "boss_jinrai"
+display_name = "雷鳴の剣聖・迅雷"
+sprite = "boss_jinrai"
+boss = true
+chapter = 3
+title = "雷鳴の剣聖"
+description = "雷を斬り裂く剣聖。神速の居合と落雷を操る。"
+hp = 1320.0
+damage = 26.0
+speed = 150.0
+poise = 160.0
+souls = 430
+base_params = {
+"body_w": 64.00,
+"body_h": 104.00,
+"max_posture_mult": 1.25,
+"hit_posture_mult": 0.75,
+"break_duration": 1.20
+}

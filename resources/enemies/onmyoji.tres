@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+id = "onmyoji"
+display_name = "陰陽師"
+sprite = "onmyoji"
+boss = false
+chapter = 0
+title = ""
+description = "符を操り、遠くから術を撃ち込む。"
+hp = 54.0
+damage = 16.0
+speed = 66.0
+poise = 22.0
+souls = 34
+base_params = {
+"body_w": 24.00,
+"body_h": 50.00,
+"max_posture_mult": 1.25
+}

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+id = "sohei"
+display_name = "僧兵"
+sprite = "sohei"
+boss = false
+chapter = 0
+title = ""
+description = "錫杖を操る武僧。長い間合いを得意とする。"
+hp = 88.0
+damage = 10.0
+speed = 84.0
+poise = 34.0
+souls = 40
+base_params = {
+"body_w": 24.00,
+"body_h": 50.00,
+"max_posture_mult": 1.25
+}

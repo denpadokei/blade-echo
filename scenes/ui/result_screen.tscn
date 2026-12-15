@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://resources/theme/blade_echo_theme.tres" id="1_vmyrh"]
+[ext_resource type="Script" path="res://scripts/ui/result_screen.gd" id="2_gm1r0"]
+
+[node name="ResultScreen" type="Control" unique_id=1544906197]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_vmyrh")
+script = ExtResource("2_gm1r0")

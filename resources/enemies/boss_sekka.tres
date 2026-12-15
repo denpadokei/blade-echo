@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+id = "boss_sekka"
+display_name = "氷刃の舞姫・雪華"
+sprite = "boss_sekka"
+boss = true
+chapter = 2
+title = "氷刃の舞姫"
+description = "氷の刃を舞わせる姫。優雅にして冷徹、凍結の陣を敷く。"
+hp = 1170.0
+damage = 22.0
+speed = 115.0
+poise = 140.0
+souls = 340
+base_params = {
+"body_w": 64.00,
+"body_h": 104.00,
+"max_posture_mult": 1.25,
+"hit_posture_mult": 0.75,
+"break_duration": 1.20
+}

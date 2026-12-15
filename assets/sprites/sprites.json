@@ -1,0 +1,979 @@
+{
+  "player": {
+    "file": "res://assets/sprites/player.png",
+    "frame_w": 96,
+    "frame_h": 96,
+    "origin": [
+      0.5,
+      0.92
+    ],
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 6,
+        "fps": 7,
+        "loop": true
+      },
+      "run": {
+        "row": 1,
+        "frames": 8,
+        "fps": 13,
+        "loop": true
+      },
+      "jump": {
+        "row": 2,
+        "frames": 2,
+        "fps": 8,
+        "loop": false
+      },
+      "fall": {
+        "row": 3,
+        "frames": 2,
+        "fps": 8,
+        "loop": false
+      },
+      "dash": {
+        "row": 4,
+        "frames": 4,
+        "fps": 14,
+        "loop": false
+      },
+      "light1": {
+        "row": 5,
+        "frames": 4,
+        "fps": 18,
+        "loop": false
+      },
+      "light2": {
+        "row": 6,
+        "frames": 4,
+        "fps": 18,
+        "loop": false
+      },
+      "light3": {
+        "row": 7,
+        "frames": 6,
+        "fps": 16,
+        "loop": false
+      },
+      "heavy": {
+        "row": 8,
+        "frames": 5,
+        "fps": 14,
+        "loop": false
+      },
+      "parry": {
+        "row": 9,
+        "frames": 3,
+        "fps": 16,
+        "loop": false
+      },
+      "hurt": {
+        "row": 10,
+        "frames": 2,
+        "fps": 12,
+        "loop": false
+      },
+      "heal": {
+        "row": 11,
+        "frames": 4,
+        "fps": 8,
+        "loop": false
+      },
+      "ultimate": {
+        "row": 12,
+        "frames": 6,
+        "fps": 13,
+        "loop": false
+      },
+      "death": {
+        "row": 13,
+        "frames": 6,
+        "fps": 8,
+        "loop": false
+      }
+    }
+  },
+  "ashigaru": {
+    "file": "res://assets/sprites/ashigaru.png",
+    "frame_w": 96,
+    "frame_h": 96,
+    "origin": [
+      0.5,
+      0.92
+    ],
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 6,
+        "loop": true
+      },
+      "walk": {
+        "row": 1,
+        "frames": 6,
+        "fps": 8,
+        "loop": true
+      },
+      "windup": {
+        "row": 2,
+        "frames": 4,
+        "fps": 11,
+        "loop": false
+      },
+      "attack": {
+        "row": 3,
+        "frames": 4,
+        "fps": 14,
+        "loop": false
+      },
+      "recover": {
+        "row": 4,
+        "frames": 3,
+        "fps": 10,
+        "loop": false
+      },
+      "cast": {
+        "row": 5,
+        "frames": 4,
+        "fps": 10,
+        "loop": false
+      },
+      "dash": {
+        "row": 6,
+        "frames": 3,
+        "fps": 14,
+        "loop": false
+      },
+      "hurt": {
+        "row": 7,
+        "frames": 2,
+        "fps": 12,
+        "loop": false
+      },
+      "stagger": {
+        "row": 8,
+        "frames": 3,
+        "fps": 10,
+        "loop": false
+      },
+      "death": {
+        "row": 9,
+        "frames": 6,
+        "fps": 8,
+        "loop": false
+      }
+    }
+  },
+  "ronin": {
+    "file": "res://assets/sprites/ronin.png",
+    "frame_w": 96,
+    "frame_h": 96,
+    "origin": [
+      0.5,
+      0.92
+    ],
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 6,
+        "loop": true
+      },
+      "walk": {
+        "row": 1,
+        "frames": 6,
+        "fps": 9,
+        "loop": true
+      },
+      "windup": {
+        "row": 2,
+        "frames": 4,
+        "fps": 10,
+        "loop": false
+      },
+      "attack": {
+        "row": 3,
+        "frames": 4,
+        "fps": 13,
+        "loop": false
+      },
+      "recover": {
+        "row": 4,
+        "frames": 3,
+        "fps": 10,
+        "loop": false
+      },
+      "cast": {
+        "row": 5,
+        "frames": 4,
+        "fps": 10,
+        "loop": false
+      },
+      "dash": {
+        "row": 6,
+        "frames": 3,
+        "fps": 14,
+        "loop": false
+      },
+      "hurt": {
+        "row": 7,
+        "frames": 2,
+        "fps": 12,
+        "loop": false
+      },
+      "stagger": {
+        "row": 8,
+        "frames": 3,
+        "fps": 10,
+        "loop": false
+      },
+      "death": {
+        "row": 9,
+        "frames": 6,
+        "fps": 8,
+        "loop": false
+      }
+    }
+  },
+  "archer": {
+    "file": "res://assets/sprites/archer.png",
+    "frame_w": 96,
+    "frame_h": 96,
+    "origin": [
+      0.5,
+      0.92
+    ],
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 6,
+        "loop": true
+      },
+      "walk": {
+        "row": 1,
+        "frames": 6,
+        "fps": 8,
+        "loop": true
+      },
+      "windup": {
+        "row": 2,
+        "frames": 4,
+        "fps": 10,
+        "loop": false
+      },
+      "attack": {
+        "row": 3,
+        "frames": 4,
+        "fps": 14,
+        "loop": false
+      },
+      "recover": {
+        "row": 4,
+        "frames": 3,
+        "fps": 10,
+        "loop": false
+      },
+      "cast": {
+        "row": 5,
+        "frames": 4,
+        "fps": 11,
+        "loop": false
+      },
+      "dash": {
+        "row": 6,
+        "frames": 3,
+        "fps": 14,
+        "loop": false
+      },
+      "hurt": {
+        "row": 7,
+        "frames": 2,
+        "fps": 12,
+        "loop": false
+      },
+      "stagger": {
+        "row": 8,
+        "frames": 3,
+        "fps": 10,
+        "loop": false
+      },
+      "death": {
+        "row": 9,
+        "frames": 6,
+        "fps": 8,
+        "loop": false
+      }
+    }
+  },
+  "shinobi": {
+    "file": "res://assets/sprites/shinobi.png",
+    "frame_w": 96,
+    "frame_h": 96,
+    "origin": [
+      0.5,
+      0.92
+    ],
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 7,
+        "loop": true
+      },
+      "walk": {
+        "row": 1,
+        "frames": 6,
+        "fps": 9,
+        "loop": true
+      },
+      "windup": {
+        "row": 2,
+        "frames": 3,
+        "fps": 12,
+        "loop": false
+      },
+      "attack": {
+        "row": 3,
+        "frames": 4,
+        "fps": 17,
+        "loop": false
+      },
+      "recover": {
+        "row": 4,
+        "frames": 3,
+        "fps": 10,
+        "loop": false
+      },
+      "cast": {
+        "row": 5,
+        "frames": 4,
+        "fps": 11,
+        "loop": false
+      },
+      "dash": {
+        "row": 6,
+        "frames": 3,
+        "fps": 15,
+        "loop": false
+      },
+      "hurt": {
+        "row": 7,
+        "frames": 2,
+        "fps": 12,
+        "loop": false
+      },
+      "stagger": {
+        "row": 8,
+        "frames": 3,
+        "fps": 10,
+        "loop": false
+      },
+      "death": {
+        "row": 9,
+        "frames": 6,
+        "fps": 8,
+        "loop": false
+      }
+    }
+  },
+  "brute": {
+    "file": "res://assets/sprites/brute.png",
+    "frame_w": 96,
+    "frame_h": 96,
+    "origin": [
+      0.5,
+      0.92
+    ],
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "row": 1,
+        "frames": 6,
+        "fps": 6,
+        "loop": true
+      },
+      "windup": {
+        "row": 2,
+        "frames": 4,
+        "fps": 9,
+        "loop": false
+      },
+      "attack": {
+        "row": 3,
+        "frames": 4,
+        "fps": 11,
+        "loop": false
+      },
+      "recover": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8,
+        "loop": false
+      },
+      "cast": {
+        "row": 5,
+        "frames": 4,
+        "fps": 9,
+        "loop": false
+      },
+      "dash": {
+        "row": 6,
+        "frames": 3,
+        "fps": 11,
+        "loop": false
+      },
+      "hurt": {
+        "row": 7,
+        "frames": 2,
+        "fps": 10,
+        "loop": false
+      },
+      "stagger": {
+        "row": 8,
+        "frames": 3,
+        "fps": 8,
+        "loop": false
+      },
+      "death": {
+        "row": 9,
+        "frames": 6,
+        "fps": 7,
+        "loop": false
+      }
+    }
+  },
+  "sohei": {
+    "file": "res://assets/sprites/sohei.png",
+    "frame_w": 96,
+    "frame_h": 96,
+    "origin": [
+      0.5,
+      0.92
+    ],
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 6,
+        "loop": true
+      },
+      "walk": {
+        "row": 1,
+        "frames": 6,
+        "fps": 8,
+        "loop": true
+      },
+      "windup": {
+        "row": 2,
+        "frames": 4,
+        "fps": 10,
+        "loop": false
+      },
+      "attack": {
+        "row": 3,
+        "frames": 4,
+        "fps": 12,
+        "loop": false
+      },
+      "recover": {
+        "row": 4,
+        "frames": 3,
+        "fps": 9,
+        "loop": false
+      },
+      "cast": {
+        "row": 5,
+        "frames": 4,
+        "fps": 9,
+        "loop": false
+      },
+      "dash": {
+        "row": 6,
+        "frames": 3,
+        "fps": 13,
+        "loop": false
+      },
+      "hurt": {
+        "row": 7,
+        "frames": 2,
+        "fps": 12,
+        "loop": false
+      },
+      "stagger": {
+        "row": 8,
+        "frames": 3,
+        "fps": 10,
+        "loop": false
+      },
+      "death": {
+        "row": 9,
+        "frames": 6,
+        "fps": 8,
+        "loop": false
+      }
+    }
+  },
+  "onmyoji": {
+    "file": "res://assets/sprites/onmyoji.png",
+    "frame_w": 96,
+    "frame_h": 96,
+    "origin": [
+      0.5,
+      0.92
+    ],
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 6,
+        "loop": true
+      },
+      "walk": {
+        "row": 1,
+        "frames": 6,
+        "fps": 8,
+        "loop": true
+      },
+      "windup": {
+        "row": 2,
+        "frames": 4,
+        "fps": 10,
+        "loop": false
+      },
+      "attack": {
+        "row": 3,
+        "frames": 4,
+        "fps": 13,
+        "loop": false
+      },
+      "recover": {
+        "row": 4,
+        "frames": 3,
+        "fps": 10,
+        "loop": false
+      },
+      "cast": {
+        "row": 5,
+        "frames": 4,
+        "fps": 10,
+        "loop": false
+      },
+      "dash": {
+        "row": 6,
+        "frames": 3,
+        "fps": 14,
+        "loop": false
+      },
+      "hurt": {
+        "row": 7,
+        "frames": 2,
+        "fps": 12,
+        "loop": false
+      },
+      "stagger": {
+        "row": 8,
+        "frames": 3,
+        "fps": 10,
+        "loop": false
+      },
+      "death": {
+        "row": 9,
+        "frames": 6,
+        "fps": 8,
+        "loop": false
+      }
+    }
+  },
+  "boss_aorashi": {
+    "file": "res://assets/sprites/boss_aorashi.png",
+    "frame_w": 128,
+    "frame_h": 128,
+    "origin": [
+      0.5,
+      0.9375
+    ],
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 6,
+        "loop": true
+      },
+      "walk": {
+        "row": 1,
+        "frames": 6,
+        "fps": 7,
+        "loop": true
+      },
+      "windup": {
+        "row": 2,
+        "frames": 4,
+        "fps": 9,
+        "loop": false
+      },
+      "attack": {
+        "row": 3,
+        "frames": 4,
+        "fps": 11,
+        "loop": false
+      },
+      "recover": {
+        "row": 4,
+        "frames": 3,
+        "fps": 9,
+        "loop": false
+      },
+      "cast": {
+        "row": 5,
+        "frames": 4,
+        "fps": 9,
+        "loop": false
+      },
+      "dash": {
+        "row": 6,
+        "frames": 3,
+        "fps": 13,
+        "loop": false
+      },
+      "hurt": {
+        "row": 7,
+        "frames": 2,
+        "fps": 11,
+        "loop": false
+      },
+      "stagger": {
+        "row": 8,
+        "frames": 3,
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "row": 9,
+        "frames": 6,
+        "fps": 8,
+        "loop": false
+      },
+      "phase": {
+        "row": 10,
+        "frames": 4,
+        "fps": 8,
+        "loop": false
+      }
+    }
+  },
+  "boss_enma": {
+    "file": "res://assets/sprites/boss_enma.png",
+    "frame_w": 128,
+    "frame_h": 128,
+    "origin": [
+      0.5,
+      0.9375
+    ],
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "row": 1,
+        "frames": 6,
+        "fps": 6,
+        "loop": true
+      },
+      "windup": {
+        "row": 2,
+        "frames": 4,
+        "fps": 8,
+        "loop": false
+      },
+      "attack": {
+        "row": 3,
+        "frames": 4,
+        "fps": 10,
+        "loop": false
+      },
+      "recover": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8,
+        "loop": false
+      },
+      "cast": {
+        "row": 5,
+        "frames": 4,
+        "fps": 8,
+        "loop": false
+      },
+      "dash": {
+        "row": 6,
+        "frames": 3,
+        "fps": 10,
+        "loop": false
+      },
+      "hurt": {
+        "row": 7,
+        "frames": 2,
+        "fps": 9,
+        "loop": false
+      },
+      "stagger": {
+        "row": 8,
+        "frames": 3,
+        "fps": 8,
+        "loop": false
+      },
+      "death": {
+        "row": 9,
+        "frames": 6,
+        "fps": 7,
+        "loop": false
+      },
+      "phase": {
+        "row": 10,
+        "frames": 4,
+        "fps": 7,
+        "loop": false
+      }
+    }
+  },
+  "boss_sekka": {
+    "file": "res://assets/sprites/boss_sekka.png",
+    "frame_w": 128,
+    "frame_h": 128,
+    "origin": [
+      0.5,
+      0.9375
+    ],
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 6,
+        "loop": true
+      },
+      "walk": {
+        "row": 1,
+        "frames": 6,
+        "fps": 7,
+        "loop": true
+      },
+      "windup": {
+        "row": 2,
+        "frames": 4,
+        "fps": 9,
+        "loop": false
+      },
+      "attack": {
+        "row": 3,
+        "frames": 4,
+        "fps": 11,
+        "loop": false
+      },
+      "recover": {
+        "row": 4,
+        "frames": 3,
+        "fps": 9,
+        "loop": false
+      },
+      "cast": {
+        "row": 5,
+        "frames": 4,
+        "fps": 9,
+        "loop": false
+      },
+      "dash": {
+        "row": 6,
+        "frames": 3,
+        "fps": 13,
+        "loop": false
+      },
+      "hurt": {
+        "row": 7,
+        "frames": 2,
+        "fps": 11,
+        "loop": false
+      },
+      "stagger": {
+        "row": 8,
+        "frames": 3,
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "row": 9,
+        "frames": 6,
+        "fps": 8,
+        "loop": false
+      },
+      "phase": {
+        "row": 10,
+        "frames": 4,
+        "fps": 8,
+        "loop": false
+      }
+    }
+  },
+  "boss_jinrai": {
+    "file": "res://assets/sprites/boss_jinrai.png",
+    "frame_w": 128,
+    "frame_h": 128,
+    "origin": [
+      0.5,
+      0.9375
+    ],
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 6,
+        "loop": true
+      },
+      "walk": {
+        "row": 1,
+        "frames": 6,
+        "fps": 7,
+        "loop": true
+      },
+      "windup": {
+        "row": 2,
+        "frames": 4,
+        "fps": 9,
+        "loop": false
+      },
+      "attack": {
+        "row": 3,
+        "frames": 4,
+        "fps": 11,
+        "loop": false
+      },
+      "recover": {
+        "row": 4,
+        "frames": 3,
+        "fps": 9,
+        "loop": false
+      },
+      "cast": {
+        "row": 5,
+        "frames": 4,
+        "fps": 8,
+        "loop": false
+      },
+      "dash": {
+        "row": 6,
+        "frames": 3,
+        "fps": 13,
+        "loop": false
+      },
+      "hurt": {
+        "row": 7,
+        "frames": 2,
+        "fps": 10,
+        "loop": false
+      },
+      "stagger": {
+        "row": 8,
+        "frames": 3,
+        "fps": 8,
+        "loop": false
+      },
+      "death": {
+        "row": 9,
+        "frames": 6,
+        "fps": 8,
+        "loop": false
+      },
+      "phase": {
+        "row": 10,
+        "frames": 4,
+        "fps": 7,
+        "loop": false
+      }
+    }
+  },
+  "boss_rasetsu": {
+    "file": "res://assets/sprites/boss_rasetsu.png",
+    "frame_w": 128,
+    "frame_h": 128,
+    "origin": [
+      0.5,
+      0.9375
+    ],
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "row": 1,
+        "frames": 6,
+        "fps": 6,
+        "loop": true
+      },
+      "windup": {
+        "row": 2,
+        "frames": 4,
+        "fps": 8,
+        "loop": false
+      },
+      "attack": {
+        "row": 3,
+        "frames": 4,
+        "fps": 10,
+        "loop": false
+      },
+      "recover": {
+        "row": 4,
+        "frames": 3,
+        "fps": 8,
+        "loop": false
+      },
+      "cast": {
+        "row": 5,
+        "frames": 4,
+        "fps": 8,
+        "loop": false
+      },
+      "dash": {
+        "row": 6,
+        "frames": 3,
+        "fps": 12,
+        "loop": false
+      },
+      "hurt": {
+        "row": 7,
+        "frames": 2,
+        "fps": 9,
+        "loop": false
+      },
+      "stagger": {
+        "row": 8,
+        "frames": 3,
+        "fps": 8,
+        "loop": false
+      },
+      "death": {
+        "row": 9,
+        "frames": 6,
+        "fps": 7,
+        "loop": false
+      },
+      "phase": {
+        "row": 10,
+        "frames": 4,
+        "fps": 7,
+        "loop": false
+      }
+    }
+  }
+}

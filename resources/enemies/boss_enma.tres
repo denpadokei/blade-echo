@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+id = "boss_enma"
+display_name = "紅蓮の鬼将・焔"
+sprite = "boss_enma"
+boss = true
+chapter = 1
+title = "紅蓮の鬼将"
+description = "紅蓮の炎をまといし鬼の将。重い一撃と業火で攻め立てる。"
+hp = 1080.0
+damage = 24.0
+speed = 78.0
+poise = 150.0
+souls = 260
+base_params = {
+"body_w": 64.00,
+"body_h": 104.00,
+"max_posture_mult": 1.25,
+"hit_posture_mult": 0.75,
+"break_duration": 1.20
+}

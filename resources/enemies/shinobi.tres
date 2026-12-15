@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+id = "shinobi"
+display_name = "忍"
+sprite = "shinobi"
+boss = false
+chapter = 0
+title = ""
+description = "疾風の如く現れ、かまいたちを放つ。"
+hp = 50.0
+damage = 14.0
+speed = 142.0
+poise = 16.0
+souls = 28
+base_params = {
+"body_w": 24.00,
+"body_h": 50.00,
+"max_posture_mult": 1.25
+}

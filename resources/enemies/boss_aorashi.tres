@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+id = "boss_aorashi"
+display_name = "竹林の主・青嵐"
+sprite = "boss_aorashi"
+boss = true
+chapter = 0
+title = "竹林の主"
+description = "千年の竹に宿りし風の主。鎌風と突進で間合いを支配する。"
+hp = 860.0
+damage = 18.0
+speed = 105.0
+poise = 120.0
+souls = 180
+base_params = {
+"body_w": 64.00,
+"body_h": 104.00,
+"max_posture_mult": 1.25,
+"hit_posture_mult": 0.75,
+"break_duration": 1.20
+}

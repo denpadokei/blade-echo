@@ -1,0 +1,26 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Exported builds and local build output
+/build/
+/builds/
+/exports/
+
+# Temp / backup / editor artifacts
+*.tmp
+*.bak
+*.orig
+*.log
+*.swp
+*~
+
+# Local test artifacts
+/tests/out/
+/tests/artifacts/
+/tests/tmp/
+tests/tmp_*
+
+# Python tooling caches
+__pycache__/
+*.pyc

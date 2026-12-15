@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+id = "archer"
+display_name = "弓兵"
+sprite = "archer"
+boss = false
+chapter = 0
+title = ""
+description = "遠間から矢を射る。接近を許せば脆い。"
+hp = 36.0
+damage = 12.0
+speed = 72.0
+poise = 12.0
+souls = 24
+base_params = {
+"body_w": 24.00,
+"body_h": 50.00,
+"max_posture_mult": 1.25
+}

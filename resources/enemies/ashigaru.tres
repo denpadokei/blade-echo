@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+id = "ashigaru"
+display_name = "足軽"
+sprite = "ashigaru"
+boss = false
+chapter = 0
+title = ""
+description = "崩れ乍らの槍働き。数で押す雑兵。"
+hp = 48.0
+damage = 14.0
+speed = 78.0
+poise = 18.0
+souls = 18
+base_params = {
+"body_w": 24.00,
+"body_h": 50.00,
+"max_posture_mult": 1.25
+}

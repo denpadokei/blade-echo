@@ -1,0 +1,61 @@
+刃響 — BLADE ECHO — Audio Generation Report
+========================================================================================================
+Format: PCM 16-bit mono 22050 Hz | target peak -1.0 dBFS | total 13.37 MB | generated in 7.9s
+
+file                 kind   dur(s)  frames   peak  peak dB    rms  rms dB centroid    edge      KB
+--------------------------------------------------------------------------------------------------
+bgm_title            music  34.286  756000  0.891    -1.00  0.250  -12.06    1748Hz 0.00000  1476.6
+bgm_dojo             music  30.000  661500  0.891    -1.00  0.193  -14.31    3079Hz 0.00000  1292.0
+bgm_result           music  24.000  529200  0.891    -1.00  0.234  -12.62    1948Hz 0.00000  1033.6
+bgm_ch1              music  30.000  661500  0.891    -1.00  0.265  -11.54    2295Hz 0.00000  1292.0
+bgm_ch2              music  34.286  756000  0.891    -1.00  0.268  -11.45    2016Hz 0.00000  1476.6
+bgm_ch3              music  28.235  622588  0.891    -1.00  0.238  -12.48    2515Hz 0.00000  1216.0
+bgm_ch4              music  31.579  696316  0.891    -1.00  0.249  -12.07    2476Hz 0.00000  1360.0
+bgm_ch5              music  33.333  735000  0.891    -1.00  0.259  -11.74    1960Hz 0.00000  1435.6
+bgm_boss             music  30.000  661500  0.891    -1.00  0.267  -11.46    2342Hz 0.00000  1292.0
+bgm_endless          music  31.169  687273  0.891    -1.00  0.225  -12.94    2185Hz 0.00000  1342.4
+sfx_slash            sfx     0.180    3969  0.891    -1.00  0.231  -12.71    4456Hz 0.00000     7.8
+sfx_slash_heavy      sfx     0.320    7056  0.891    -1.00  0.279  -11.10    3335Hz 0.00000    13.8
+sfx_hit              sfx     0.140    3087  0.891    -1.00  0.216  -13.33    3690Hz 0.00000     6.1
+sfx_hit_heavy        sfx     0.250    5512  0.891    -1.00  0.203  -13.85    2891Hz 0.00000    10.8
+sfx_parry            sfx     0.450    9922  0.891    -1.00  0.140  -17.11    3507Hz 0.00000    19.4
+sfx_dodge            sfx     0.200    4410  0.891    -1.00  0.247  -12.13    4927Hz 0.00000     8.7
+sfx_hurt             sfx     0.250    5512  0.891    -1.00  0.242  -12.33    2204Hz 0.00000    10.8
+sfx_enemy_die        sfx     0.450    9922  0.891    -1.00  0.223  -13.05    3714Hz 0.00000    19.4
+sfx_boss_die         sfx     1.400   30870  0.891    -1.00  0.215  -13.37    2792Hz 0.00000    60.3
+sfx_heal             sfx     0.500   11025  0.891    -1.00  0.308  -10.23     940Hz 0.00000    21.6
+sfx_ultimate         sfx     0.900   19845  0.891    -1.00  0.184  -14.71    3638Hz 0.00000    38.8
+sfx_select           sfx     0.060    1323  0.891    -1.00  0.296  -10.57    3318Hz 0.00000     2.6
+sfx_confirm          sfx     0.120    2646  0.891    -1.00  0.212  -13.46    2433Hz 0.00000     5.2
+sfx_back             sfx     0.100    2205  0.891    -1.00  0.209  -13.61    1391Hz 0.00000     4.3
+sfx_wave             sfx     0.500   11025  0.891    -1.00  0.356   -8.97    1525Hz 0.00000    21.6
+sfx_victory          sfx     1.200   26460  0.891    -1.00  0.235  -12.60    1376Hz 0.00000    51.7
+sfx_defeat           sfx     1.200   26460  0.891    -1.00  0.371   -8.62    1140Hz 0.00000    51.7
+sfx_break            sfx     0.450    9922  0.891    -1.00  0.182  -14.81    3656Hz 0.00000    19.4
+sfx_charge           sfx     0.500   11025  0.891    -1.00  0.265  -11.55    2340Hz 0.00000    21.6
+sfx_projectile       sfx     0.150    3308  0.891    -1.00  0.248  -12.10    4876Hz 0.00000     6.5
+sfx_stance           sfx     0.350    7717  0.891    -1.00  0.178  -14.97    4940Hz 0.00000    15.1
+sfx_buy              sfx     0.400    8820  0.891    -1.00  0.303  -10.37    3581Hz 0.00000    17.3
+sfx_error            sfx     0.180    3969  0.891    -1.00  0.281  -11.04     297Hz 0.00000     7.8
+sfx_achievement      sfx     0.800   17640  0.891    -1.00  0.245  -12.21    2524Hz 0.00000    34.5
+
+Music arrangement notes
+--------------------------------------------------------------------------------------------------------
+bgm_title   D hirajoshi, 84 BPM, 12 bars. Flute main theme over warm pads, koto arpeggios, soft bass/bells.
+bgm_dojo    G major pentatonic, 96 BPM, 12 bars. Shamisen-style lead plucks, koto, soft pad, light percussion.
+bgm_result  D hirajoshi, 80 BPM, 8 bars. Calm proud variation quoting the title motif; flute, koto, bells, soft drums.
+bgm_ch1     D yo pentatonic, 128 BPM, 16 bars. Breathy flute lead, koto 8ths + 16th sparkle, taiko/shime groove, bass.
+bgm_ch2     D Phrygian, 140 BPM, 20 bars. War-march taiko, brass saw/square stabs, aggressive lead, 8th/16th bass ostinato.
+bgm_ch3     E Dorian, 136 BPM, 16 bars. Celesta/glass-bell 16th arpeggios, airy pad, ice lead, crisp kick/snare/rim/shaker.
+bgm_ch4     A minor pentatonic, 152 BPM, 20 bars. Syncopated kick/snare, 16th chugging bass, sharp saw arps, fast lead runs.
+bgm_ch5     D harmonic minor, 144 BPM, 20 bars. Organ drone + low pad, heavy taiko, tritone bell clusters, wailing lead.
+bgm_boss    E minor pentatonic, 160 BPM, 20 bars. Driving kick/snare, distorted chugging bass, aggressive lead, breaks at bars 8 & 16.
+bgm_endless D Phrygian, 154 BPM, 20 bars. Hypnotic taiko + breakbeat, ostinato bass, escalating layers, dark lead, F-Eb-D climax.
+
+Validation
+--------------------------------------------------------------------------------------------------------
+PASS: 10 music + 24 SFX present and valid.
+Checks: RIFF/WAVE header + declared size; 22050 Hz / 1 ch / 16-bit PCM; expected duration; peak == -1 dBFS;
+no clipped samples (>0.999); non-silent RMS; |DC| <= 0.002; loop edges zero (first/last sample, seam jump, 4-sample window);
+music 24-36 s (bgm_result 20-28 s, all within 20-40 s); total size <= 35 MB; finite samples; musical spectral balance
+(music centroid 150-6000 Hz, SFX centroid 40-10000 Hz); no silent gap in music (quietest 0.25 s window RMS >= -40 dBFS).

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+id = "brute"
+display_name = "剛力"
+sprite = "brute"
+boss = false
+chapter = 0
+title = ""
+description = "鉄槌を振るう巨漢。一撃は重いが動きは鈍い。"
+hp = 130.0
+damage = 24.0
+speed = 56.0
+poise = 55.0
+souls = 58
+base_params = {
+"body_w": 34.00,
+"body_h": 64.00,
+"max_posture_mult": 1.25
+}
